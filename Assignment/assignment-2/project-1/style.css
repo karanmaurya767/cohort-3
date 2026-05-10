@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Inter', sans-serif;
+
+}
+
+/*  --------------
+Header-section styling start here
+--------- */
+
+
+
+header nav .navbar{
+    height: 60px;
+    width: 100%;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2%;
+    flex-wrap: wrap;
+
+}
+
+header nav .navbar .menu-list a{
+    margin-left: 5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: rgb(65, 62, 62);
+
+}
+
+header nav .navbar .logo{
+    height: 55px;
+    width: 55px;
+}
+
+header nav .navbar .logo img{
+    height: 100%;
+    width: 100%;
+}
+header nav .navbar .menu-icon{
+    height: 55px;
+    width: 55px;
+}
+
+header nav .navbar .menu-icon img{
+    height: 100%;
+    width: 100%;
+}
+
+
+
+
+/*  --------------
+Header-section styling end here
+--------- */
+
+
+
+/*  --------------
+Header-section styling hero  here
+--------- */
+
+section .hero{
+    height: 80vh;
+    width: 100%;
+    /* background-color: aquamarine; */
+    display: flex;
+    padding: 2rem 3rem;
+}
+section .hero .left{
+    height: 100%;
+    width: 40%;
+    /* background-color: rgb(255, 127, 238); */
+    padding: 1rem 2rem;
+    
+}
+section .hero .right{
+    height: 100%;
+    width: 60%;
+    /* background-color: rgb(163, 255, 127); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section .hero .right .box{
+    height: 240px;
+    width: 150px;
+    /* background-color: blueviolet; */
+    margin-left: 1rem;
+    border-radius: .5rem;
+}
+
+img{
+    height: 100%;
+    width: 100%;
+}
+
+
+.hero .left h1{
+    font-size: 2.8rem;
+    font-weight: 400;
+}
+.hero .left p{
+    
+    font-weight: 400;
+}
+
+span{
+    color: #FD4A34;
+}
+
+
+
+
+
+
+
+
